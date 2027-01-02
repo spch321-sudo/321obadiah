@@ -5303,7 +5303,7 @@ function tglL(i, ref){ OPENL[i] = OPENL[i] ? 0 : 1; openV(ref); }
 function vCourse(){
   if (!R.ch){
     setTitle('課程', false);
-    let h = `<div class="sect"><p class="eyebrow">三講</p><h2 class="big">一章一講，走完全卷。</h2></div>`;
+    let h = `<div class="sect"><p class="eyebrow">一講</p><h2 class="big">一章一講，走完全卷。</h2></div>`;
     CH.forEach(c => {
       const st = stepsOf(c.n).length;
       const a = ARCS.find(x => x[1] === c.n);
@@ -9592,8 +9592,8 @@ if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
 })();
 </script>
 <script src="chat321.js?v=ch1225"></script>
-<script src="assess321.js?v=zf0102"></script>
-<script src="mem321.js?v=zf0102"></script>
+<script src="assess321.js?v=r30102"></script>
+<script src="mem321.js?v=r30102"></script>
 <script src="bgm321.js?v=bg1221h-sp1222"></script>
 <script id="RATE321">/* sp1222：語速改在手機端調整（playbackRate）；設定裡一改就立刻套到播放中的元素 */
 function ttsRateSyncAll(){
